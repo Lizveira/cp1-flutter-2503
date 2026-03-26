@@ -1,0 +1,8 @@
+Aluna Elizandra rm552288
+
+Resposta
+Qual é o papel do model na aplicação e por que é importante converter o
+JSON da API em objetos tipados
+
+O papel do model é definir e representar o json externo dentro do nosso projeto 
+Para que sejam recebido e tenham conexão com o restante da aplicação; 
